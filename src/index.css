@@ -2111,6 +2111,18 @@ html { overflow-x: hidden; }
   }
 }
 
+@media (max-width: 720px), (pointer: coarse) {
+  .hero-stats li,
+  .difficulty-btn,
+  .category-report,
+  .score-board,
+  .feedback-banner,
+  .clue-list li,
+  .hint-card,
+  .recap li {
+    backdrop-filter: blur(8px);
+  }
+}
 
 [data-theme="light"] .phone-send {
   background: #34c759;
@@ -2409,108 +2421,16 @@ html { overflow-x: hidden; }
   .btn-cta:hover { transform: none; }
 }
 
-
-@media (max-width: 360px) {
-  .quiz-scenario-label { display: none; }
-  .quiz-brand-name { font-size: 0.82rem; }
-}
-
-/* Telefon ve dar ekranda ağır efektleri sadeleştir: masaüstü görünümü durur. */
-@media (pointer: coarse), (max-width: 768px) {
-  .scene-spot { display: none !important; will-change: auto; }
-  .scene-scan { display: none; }
-  .scene-orb {
-    animation: none;
-    filter: none;
-    opacity: 0.28;
-  }
-  .scene-floor { animation: none; }
-  .scan-sweep { display: none; animation: none; }
-  .tilt-wrap,
-  .tilt-wrap:hover {
-    transform: none !important;
-    will-change: auto;
-    filter: none !important;
-  }
-  .shield-scan { animation: none; }
-  .confetti { display: none; }
-  .rank-crest { animation: none; }
-
-  .hero-stats li,
-  .difficulty-btn,
-  .category-report,
-  .score-board,
-  .feedback-banner,
-  .clue-list li,
-  .hint-card,
-  .recap li,
-  .mail,
-  .btn-choice,
-  .prefs-btn,
-  .tip-card,
-  .history-chart,
-  .dialog-card,
-  .lens-pop,
-  .quiz-pill {
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-  }
-  .hero-stats li,
-  .difficulty-btn,
-  .category-report,
-  .score-board,
-  .feedback-banner,
-  .clue-list li,
-  .hint-card,
-  .recap li,
-  .btn-choice,
+@media (max-width: 720px), (pointer: coarse) {
   .tip-card,
   .history-chart,
   .dialog-card,
   .lens-pop {
-    background: rgba(8, 12, 20, 0.94);
-  }
-  [data-theme="light"] .hero-stats li,
-  [data-theme="light"] .difficulty-btn,
-  [data-theme="light"] .category-report,
-  [data-theme="light"] .score-board,
-  [data-theme="light"] .feedback-banner,
-  [data-theme="light"] .clue-list li,
-  [data-theme="light"] .hint-card,
-  [data-theme="light"] .recap li,
-  [data-theme="light"] .btn-choice,
-  [data-theme="light"] .tip-card,
-  [data-theme="light"] .history-chart,
-  [data-theme="light"] .dialog-card,
-  [data-theme="light"] .lens-pop {
-    background: rgba(255, 255, 255, 0.94);
-  }
-
-  .score-board,
-  .history-chart,
-  .tip-board,
-  .recap,
-  .clue-list,
-  .category-report {
-    content-visibility: auto;
-    contain-intrinsic-size: 1px 240px;
-  }
-
-  .quiz-card-enter.is-hit .mail,
-  .quiz-card-enter.is-hit .phone-bezel,
-  .quiz-card-enter.is-miss .mail,
-  .quiz-card-enter.is-miss .phone-bezel {
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(8px);
   }
 }
 
-@media (pointer: coarse), (max-width: 768px) {
-  .history-path,
-  .history-area,
-  .history-dot,
-  .history-label {
-    animation: none;
-    stroke-dashoffset: 0;
-    opacity: 1;
-  }
+@media (max-width: 360px) {
+  .quiz-scenario-label { display: none; }
+  .quiz-brand-name { font-size: 0.82rem; }
 }
