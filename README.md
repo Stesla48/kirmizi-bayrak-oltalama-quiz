@@ -6,7 +6,7 @@ Bu proje eğitim amaçlıdır. Senaryolar tamamen hayalîdir; gerçek kurumlarla
 
 ## Canlı demo
 
-Canlı demo yakında eklenecek.
+🔗 **[kirmizibayrak.netlify.app](https://kirmizibayrak.netlify.app)**
 
 ## Özellikler
 
