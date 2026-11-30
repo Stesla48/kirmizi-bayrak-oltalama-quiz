@@ -58,11 +58,10 @@ npm run build
 npm run preview
 ```
 
-`dist` klasörü Netlify, Vercel veya GitHub Pages gibi bir platforma yüklenebilir.
 
 ## Yapay zekanın kullanımı
 
-Geliştirme sürecinde bir yapay zeka asistanından yardım aldım:
+Geliştirme sürecinde grok yapay zeka asistanından yardım aldım:
 
 - Uygulamanın fikrini, ekranlarını (açılış, soru, sonuç) ve veri modelini birlikte planladık.
 - Bileşen iskeleti, stil önerileri ve hata ayıklama için destek aldım.
