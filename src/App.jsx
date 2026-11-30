@@ -177,7 +177,11 @@ export default function App() {
   }
 
   const endRound = () => {
-    finishRound(answers)
+    // Yarım tur ana sayfaya döner; skor geçmişe yazılmaz.
+    setSelected(null)
+    setTimedOut(false)
+    setRevealed(false)
+    setScreen("start")
   }
 
   return (

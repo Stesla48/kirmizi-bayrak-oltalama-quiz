@@ -55,10 +55,10 @@ function EndDialog({ onConfirm, onClose }) {
         onClick={(event) => event.stopPropagation()}
       >
         <h2 id={titleId}>Tur şimdi bitsin mi?</h2>
-        <p id={textId}>Cevapladığın sorular sonuç ekranında görünecek. Bu soruyu henüz cevaplamadıysan sayılamaz.</p>
+        <p id={textId}>Tur sonlandırılacak ve ana sayfaya döneceksin. Bu turun skoru kaydedilmez.</p>
         <div className="dialog-actions">
           <button type="button" className="btn-cta" onClick={onConfirm}>
-            <span>Evet, bitir</span>
+            <span>Evet, ana sayfaya dön</span>
           </button>
           <button type="button" className="btn-secondary" onClick={onClose}>
             Vazgeç
@@ -101,7 +101,7 @@ export default function QuizScreen({
       <header className="quiz-top">
         <div className="quiz-brand">
           <span className="mini-flag" aria-hidden="true" />
-          <span>Kırmızı Bayrak</span>
+          <span className="quiz-brand-name">Kırmızı Bayrak</span>
           <em className="quiz-level">{LEVEL_LABEL[difficulty] || "Orta"}</em>
         </div>
         <TimerRing
@@ -115,13 +115,14 @@ export default function QuizScreen({
           <b style={{ width: `${((index + 1) / total) * 100}%` }} />
         </div>
         <div className="quiz-meta">
-          <span>
-            Senaryo {index + 1}/{total}
+          <span className="quiz-scenario" aria-label={`Senaryo ${index + 1} / ${total}`}>
+            <span className="quiz-scenario-label">Senaryo </span>
+            {index + 1}/{total}
           </span>
-          <span className="quiz-score">
+          <span className="quiz-pill quiz-score">
             Skor <strong key={score}>{score}</strong>
           </span>
-          <span className={`quiz-streak ${streak > 0 ? "is-hot" : ""}`} aria-label={`Art arda doğru: ${streak}`}>
+          <span className={`quiz-pill quiz-streak ${streak > 0 ? "is-hot" : ""}`} aria-label={`Art arda doğru: ${streak}`}>
             <svg viewBox="0 0 16 20" width="12" height="15" aria-hidden="true">
               <path d="M8 1s3 4 3 7c0 2-1.2 3.2-3 3.2S5 10 5 8c0-1.4.8-3 1.4-4C4.2 6 3 8.2 3 11c0 3 2.2 6 5 6s5-3 5-6c0-4-2.6-7.5-5-10z" fill="currentColor" />
             </svg>

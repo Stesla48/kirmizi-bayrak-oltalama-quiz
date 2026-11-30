@@ -91,8 +91,8 @@ export const smsQuestions = [
     body: [
       { text: "Tebrikler! Kampanyamızda" },
       { text: "50.000 TL kazandınız.", flag: "odul" },
-      { text: "Ödülü almak için IBAN ve T.C. kimlik doğrulaması yapın:" },
       { text: "Ödülü almak için IBAN ve T.C. kimlik numaranı bu mesaja yanıt olarak yaz.", flag: "veri" },
+      { text: " İşlemi bugün tamamlamazsan ödülün iptal edilir." },
     ],
     isPhishing: true,
     flags: [

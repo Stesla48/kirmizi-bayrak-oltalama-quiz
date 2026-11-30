@@ -28,7 +28,7 @@ Canlı demo yakında eklenecek.
 - Linklere tıklayınca sayfa açılmaz. Kolay seviyede üzerine gelince, odaklanınca veya dokununca alan adı büyüteci adresi parçalar. Orta ve zor seviyede büyüteç yalnızca cevap verdikten sonra açılır; cevap öncesi linkler nötr durur ve cevabı ele vermez
 - Sonuç ekranında “Oltalamayı anlamanın 5 yolu” bilgi kartları
 - Önceki turların skorlarını gösteren ilerleme grafiği (tarayıcıda saklanır)
-- Turu sonlandırma: onay kutusundan sonra yalnızca cevaplanan sorular sonuçta sayılır
+- Turu sonlandırma: onaydan sonra ana sayfaya dönülür, yarım turun skoru kaydedilmez
 - Mobil ve tablet uyumlu arayüz
 
 ## Teknolojiler
@@ -84,6 +84,8 @@ Geliştirme sürecinde bir yapay zeka asistanından yardım aldım:
 - Alan adı büyüteci (kolay, üzerine gelince): `ekran-goruntuleri/kolay-link-buyutec.png`, `ekran-goruntuleri/alan-adi-buyutec.png`
 - Orta seviyede cevap öncesi ve sonrası link: `ekran-goruntuleri/orta-link-once.png`, `ekran-goruntuleri/orta-link-sonra.png`
 - Turu sonlandır onay kutusu: `ekran-goruntuleri/turu-sonlandir.png`
+- Soru üst çubuğu: `ekran-goruntuleri/baslik-masaustu.png`, `ekran-goruntuleri/baslik-mobil-390.png`
+- İlerleme grafiği: `ekran-goruntuleri/ilerleme-grafigi.png`
 - Tablet: `ekran-goruntuleri/tablet-acilis.png`, `ekran-goruntuleri/tablet-soru.png`, `ekran-goruntuleri/tablet-1024-dikey.png`, `ekran-goruntuleri/tablet-1024-yatay.png`
 
 ## Lisans

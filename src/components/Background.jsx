@@ -209,7 +209,6 @@ export default function Background() {
       <div className="scene-orb scene-orb-b" />
       <div className="scene-orb scene-orb-c" />
       <div className="scene-spot" ref={spotRef} />
-      <div className="scene-horizon" />
       <div className="scene-vignette" />
       <div className="scene-scan" />
     </div>

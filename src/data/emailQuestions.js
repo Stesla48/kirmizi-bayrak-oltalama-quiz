@@ -459,7 +459,7 @@ export const emailQuestions = [
     body: [
       { text: "Toplantıdayım, kısa yazıyorum." },
       { text: "Acil müşteri hediyesi için 10 adet 500 TL dijital kart al, kodları bu maile ilet.", flag: "hedef" },
-      { text: "Kart kodlarını aldıktan sonra bu e-postaya ilet.", flag: "veri" },
+      { text: " Bunu ekibe söyleme, toplantı bitmeden halletmeni istiyorum.", flag: "veri" },
     ],
     isPhishing: true,
     flags: [
