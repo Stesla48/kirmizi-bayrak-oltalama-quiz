@@ -26,7 +26,9 @@ function CodeRain() {
     let boot = 0
     let last = 0
     let running = false
-    const state = { cols: [], gap: 24, font: 15, w: 0, h: 0 }
+    let scrolling = false
+    let scrollTimer = 0
+    const state = { cols: [], gap: 24, font: 15, w: 0, h: 0, compact: false }
 
     const colors = () =>
       isLightTheme()
@@ -46,24 +48,24 @@ function CodeRain() {
     const layout = () => {
       const w = window.innerWidth
       const h = window.innerHeight
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
+      const compact = isCompact()
+      const dpr = Math.min(window.devicePixelRatio || 1, compact ? 1 : 1.5)
       canvas.width = Math.max(1, Math.floor(w * dpr))
       canvas.height = Math.max(1, Math.floor(h * dpr))
       canvas.style.width = `${w}px`
       canvas.style.height = `${h}px`
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
 
-      const compact = isCompact()
-      const gap = compact ? 28 : 22
       const font = compact ? 13 : 15
-      const count = Math.ceil(w / gap)
-      state.gap = gap
+      const count = compact ? Math.min(12, Math.max(8, Math.ceil(w / 56))) : Math.ceil(w / 22)
+      state.compact = compact
+      state.gap = w / Math.max(count, 1)
       state.font = font
       state.w = w
       state.h = h
       state.cols = Array.from({ length: count }, () => ({
         y: Math.random() * h,
-        speed: (compact ? 0.55 : 0.85) + Math.random() * (compact ? 0.7 : 1.15),
+        speed: (compact ? 0.4 : 0.85) + Math.random() * (compact ? 0.45 : 1.15),
       }))
     }
 
@@ -92,24 +94,26 @@ function CodeRain() {
     const tick = (now) => {
       if (!running) return
       raf = requestAnimationFrame(tick)
-      if (now - last < 33) return
+      if (scrolling) return
+      const frameMs = state.compact ? 50 : 33
+      if (now - last < frameMs) return
       last = now
-      const { w, h, gap, font, cols } = state
+      const { w, h, gap, font, cols, compact } = state
       const pal = colors()
       ctx.fillStyle = pal.fade
       ctx.fillRect(0, 0, w, h)
       paintFont()
       const step = font + 4
-      const tail = isCompact() ? 8 : 3
+      const tail = compact ? 2 : 3
       for (let i = 0; i < cols.length; i += 1) {
         const col = cols[i]
         const x = i * gap + gap / 2
         ctx.fillStyle = pal.head
         ctx.fillText(glyph(), x, col.y)
         ctx.fillStyle = pal.mid
-        for (let t = 1; t <= tail; t += 1) {
-          ctx.globalAlpha = Math.max(0.16, 1 - t / (tail + 0.6))
-          ctx.fillText(glyph(), x, col.y - step * t)
+        for (let n = 1; n <= tail; n += 1) {
+          ctx.globalAlpha = Math.max(0.16, 1 - n / (tail + 0.6))
+          ctx.fillText(glyph(), x, col.y - step * n)
         }
         ctx.globalAlpha = 1
         col.y += col.speed * (font * 0.7)
@@ -149,15 +153,27 @@ function CodeRain() {
     })
     themeWatch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] })
 
+    const onScroll = () => {
+      if (!state.compact) return
+      scrolling = true
+      window.clearTimeout(scrollTimer)
+      scrollTimer = window.setTimeout(() => {
+        scrolling = false
+      }, 180)
+    }
+
     layout()
-    boot = window.setTimeout(start, 160)
+    boot = window.setTimeout(start, 280)
     window.addEventListener("resize", onResize, { passive: true })
+    window.addEventListener("scroll", onScroll, { passive: true, capture: true })
     document.addEventListener("visibilitychange", onVisibility)
 
     return () => {
       window.clearTimeout(boot)
+      window.clearTimeout(scrollTimer)
       stop()
       window.removeEventListener("resize", onResize)
+      window.removeEventListener("scroll", onScroll, { capture: true })
       document.removeEventListener("visibilitychange", onVisibility)
       themeWatch.disconnect()
     }
@@ -173,8 +189,8 @@ export default function Background() {
   const frame = useRef(0)
 
   useEffect(() => {
-    const coarse = window.matchMedia("(pointer: coarse)").matches
-    if (coarse) {
+    const lite = window.matchMedia("(pointer: coarse), (max-width: 768px)").matches
+    if (lite) {
       if (spotRef.current) spotRef.current.style.display = "none"
       return
     }

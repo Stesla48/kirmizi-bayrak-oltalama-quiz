@@ -69,23 +69,37 @@ Geliştirme sürecinde grok yapay zeka asistanından yardım aldım:
 
 ## Ekran görüntüleri
 
-- Açılış ekranı: `ekran-goruntuleri/acilis.png`
-- Açılış (açık tema): `ekran-goruntuleri/acilis-acik.png`
-- Soru ekranı: `ekran-goruntuleri/soru.png`
-- Kırmızı bayrakların açıklandığı ekran: `ekran-goruntuleri/soru-ipucu.png`
-- Yanlış cevap ekranı: `ekran-goruntuleri/yanlis.png`
-- Yanlış cevap (açık tema): `ekran-goruntuleri/yanlis-acik.png`
-- Sonuç ekranı: `ekran-goruntuleri/sonuc.png`
-- Sonuç (açık tema): `ekran-goruntuleri/sonuc-acik.png`
-- Telefon: `ekran-goruntuleri/mobil-acilis.png`, `ekran-goruntuleri/mobil-soru.png`, `ekran-goruntuleri/mobil-yanlis.png`, `ekran-goruntuleri/mobil-sonuc.png`
-- Süre halkası (yakın çekim): `ekran-goruntuleri/sure-22-masaustu.png`, `ekran-goruntuleri/sure-5-masaustu.png`
-- Açık temada SMS: `ekran-goruntuleri/soru-sms-acik.png`, `ekran-goruntuleri/soru-sms-acik-yakin.png`
-- Alan adı büyüteci (kolay, üzerine gelince): `ekran-goruntuleri/kolay-link-buyutec.png`, `ekran-goruntuleri/alan-adi-buyutec.png`
-- Orta seviyede cevap öncesi ve sonrası link: `ekran-goruntuleri/orta-link-once.png`, `ekran-goruntuleri/orta-link-sonra.png`
-- Turu sonlandır onay kutusu: `ekran-goruntuleri/turu-sonlandir.png`
-- Soru üst çubuğu: `ekran-goruntuleri/baslik-masaustu.png`, `ekran-goruntuleri/baslik-mobil-390.png`
-- İlerleme grafiği: `ekran-goruntuleri/ilerleme-grafigi.png`
-- Tablet: `ekran-goruntuleri/tablet-acilis.png`, `ekran-goruntuleri/tablet-soru.png`, `ekran-goruntuleri/tablet-1024-dikey.png`, `ekran-goruntuleri/tablet-1024-yatay.png`
+Açılış ekranı (koyu tema):
+
+![Açılış ekranı, koyu tema](ekran-goruntuleri/acilis.png)
+
+Açılış ekranı (açık tema):
+
+![Açılış ekranı, açık tema](ekran-goruntuleri/acilis-acik.png)
+
+Soru ekranı (e-posta senaryosu):
+
+![Soru ekranı, e-posta](ekran-goruntuleri/soru.png)
+
+Yanlış cevap: işaretlenen ipuçları ve alan adı büyüteci:
+
+![Yanlış cevap, ipuçları ve alan adı büyüteci](ekran-goruntuleri/yanlis.png)
+
+Sonuç ekranı: skor tablosu, ilerleme grafiği ve beş ipucu:
+
+![Sonuç ekranı](ekran-goruntuleri/sonuc.png)
+
+Telefon açılışı:
+
+![Telefon açılış ekranı](ekran-goruntuleri/mobil-acilis.png)
+
+Telefon soru ekranı (SMS senaryosu):
+
+![Telefon soru ekranı, SMS](ekran-goruntuleri/mobil-soru.png)
+
+Telefon sonuç ekranı:
+
+![Telefon sonuç ekranı](ekran-goruntuleri/mobil-sonuc.png)
 
 ## Lisans
 
