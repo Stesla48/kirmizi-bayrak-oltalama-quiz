@@ -69,37 +69,51 @@ Geliştirme sürecinde grok yapay zeka asistanından yardım aldım:
 
 ## Ekran görüntüleri
 
-Açılış ekranı (koyu tema):
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ekran-goruntuleri/acilis.png" alt="Açılış ekranı, koyu tema" />
+      <br /><sub>Açılış — koyu tema</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ekran-goruntuleri/acilis-acik.png" alt="Açılış ekranı, açık tema" />
+      <br /><sub>Açılış — açık tema</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="ekran-goruntuleri/soru.png" alt="Soru ekranı, e-posta senaryosu" />
+      <br /><sub>Soru — e-posta</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="ekran-goruntuleri/yanlis.png" alt="Yanlış cevap, ipuçları ve alan adı büyüteci" />
+      <br /><sub>Yanlış cevap ve büyüteç</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="ekran-goruntuleri/sonuc.png" alt="Sonuç ekranı, skor tablosu ve ilerleme grafiği" width="70%" />
+      <br /><sub>Sonuç — skor tablosu ve ilerleme</sub>
+    </td>
+  </tr>
+</table>
 
-![Açılış ekranı, koyu tema](ekran-goruntuleri/acilis.png)
-
-Açılış ekranı (açık tema):
-
-![Açılış ekranı, açık tema](ekran-goruntuleri/acilis-acik.png)
-
-Soru ekranı (e-posta senaryosu):
-
-![Soru ekranı, e-posta](ekran-goruntuleri/soru.png)
-
-Yanlış cevap: işaretlenen ipuçları ve alan adı büyüteci:
-
-![Yanlış cevap, ipuçları ve alan adı büyüteci](ekran-goruntuleri/yanlis.png)
-
-Sonuç ekranı: skor tablosu, ilerleme grafiği ve beş ipucu:
-
-![Sonuç ekranı](ekran-goruntuleri/sonuc.png)
-
-Telefon açılışı:
-
-![Telefon açılış ekranı](ekran-goruntuleri/mobil-acilis.png)
-
-Telefon soru ekranı (SMS senaryosu):
-
-![Telefon soru ekranı, SMS](ekran-goruntuleri/mobil-soru.png)
-
-Telefon sonuç ekranı:
-
-![Telefon sonuç ekranı](ekran-goruntuleri/mobil-sonuc.png)
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="ekran-goruntuleri/mobil-acilis.png" alt="Telefon açılış ekranı" />
+      <br /><sub>Telefon açılışı</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="ekran-goruntuleri/mobil-soru.png" alt="Telefon soru ekranı, SMS senaryosu" />
+      <br /><sub>Telefon — SMS</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="ekran-goruntuleri/mobil-sonuc.png" alt="Telefon sonuç ekranı" />
+      <br /><sub>Telefon sonuç</sub>
+    </td>
+  </tr>
+</table>
 
 ## Lisans
 
